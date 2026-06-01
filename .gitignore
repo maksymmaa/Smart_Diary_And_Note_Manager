@@ -1,0 +1,11 @@
+# IDE and System Files
+.idea/
+.DS_Store
+
+# Python Byte-code
+**/__pycache__/
+*.py[cod]
+
+# User Data & Security Credentials
+password.txt
+secret/
