@@ -1,6 +1,6 @@
 # Smart Diary & Note Manager
 
-A modular, password-protected command-line application built in Python for creating, managing, and searching personal notes securely. 
+A modular, password-protected command-line application built in Python for creating, managing and searching personal notes securely. 
 
 ## Features
 * **Authentication Barrier:** Restricts access via a localized password verification system.
@@ -20,7 +20,7 @@ Smart Diary & Note Manager/
 │   └── password                 # Secure local password storage (git-ignored)
 ├── tools/
 │   ├── check_data_save.py       # Handles startup data recovery and parsing validation
-│   ├── modify_password.py       # Manages credential creation, validation rules, and changes
+│   ├── modify_password.py       # Manages credential creation, validation rules and changes
 │   └── notes_tools.py           # Core CRUD engine handling text utilities and search algorithms
 ├── .gitignore                   # Safe-keeping rules for private data exclusion
 ├── LICENSE                      # Project distribution permissions
@@ -33,6 +33,6 @@ Smart Diary & Note Manager/
 Python 3.10 or higher is required due to the utilization of structural pattern matching (match/case).
 
 ## How to Run
-Clone the repository, navigate to the project root directory, and execute the main entry point:
+Clone the repository, navigate to the project root directory and execute the main entry point:
 ```bash
 python main.py
